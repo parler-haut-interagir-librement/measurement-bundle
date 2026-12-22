@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=6ec3ede78caf317fc21ba53503cd2e4e71be2046eead834d4a7c726c6dab9f05 -->
+<!-- phil-dev source-sha256=640dcce7da22e8a998939dd6b3903026287bd0ec4c5d5d3f91a7a5245a66f9fe -->
 # phil/measurement-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/measurement-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/measurement-bundle)
 
 **Poids et dimensions dans les formulaires, la validation, Twig et Doctrine de Symfony, sous forme de nombres décimaux
 exacts avec leurs unités, par canal de vente, écrits dans chaque locale.**
@@ -65,7 +67,7 @@ phil_measurement:
 
 ## Prérequis
 
-PHP 8.5 ou une version plus récente avec l'extension `intl`, et Symfony 8.2 ou une version plus récente. Doctrine
+PHP 8.5 ou une version plus récente avec l'extension `intl`, et Symfony 8.2.2 ou une version plus récente. Doctrine
 DBAL 4 pour le type de colonne, Twig 3 pour les filtres.
 
 ## Contribuer

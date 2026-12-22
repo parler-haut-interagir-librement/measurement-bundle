@@ -1,5 +1,7 @@
 # phil/measurement-bundle
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/measurement-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/measurement-bundle)
+
 **Weights and sizes in Symfony forms, validation, Twig and Doctrine, as exact decimals with their units, per sales
 channel, written in each locale.**
 
@@ -64,7 +66,7 @@ phil_measurement:
 
 ## Requirements
 
-PHP 8.5 or later with the `intl` extension, and Symfony 8.2 or later. Doctrine DBAL 4 for the column type, Twig 3 for
+PHP 8.5 or later with the `intl` extension, and Symfony 8.2.2 or later. Doctrine DBAL 4 for the column type, Twig 3 for
 the filters.
 
 ## Contributing
